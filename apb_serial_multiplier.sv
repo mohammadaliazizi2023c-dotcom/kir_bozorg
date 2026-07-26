@@ -86,13 +86,11 @@ always_ff @(posedge PCLK, negedge PRESETn) begin
         PRDATA <= '0;
     end
     else begin
-        if (PENABLE) begin
-            if (PSEL) begin
-                    case (PADDR)
-                        32'h0000_0008: PRDATA <= mul_out;
-                        default: PRDATA <= '0;
-                    endcase
-            end 
+        if (PSEL == 1'b1 && PWRITE == 1'b0) begin
+            case (PADDR)
+                32'h0000_0008: PRDATA <= mul_out;
+                default: PRDATA <= '0;
+            endcase
         end
     end
 end
