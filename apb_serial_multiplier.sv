@@ -74,7 +74,7 @@ always_ff @(posedge PCLK, negedge PRESETn) begin
         end else begin
             mul_a <= mul_a;
             mul_b <= mul_b;
-            mul_start <= mul_start;
+            mul_start <= '0;
         end
     end
 end
