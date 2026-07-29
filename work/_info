@@ -1,0 +1,137 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/Moham/OneDrive/Documenti/school/lab rossi/homework
+vapb_bus
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1785238439
+!i10b 1
+!s100 FnaYfCTaZZFF`9CXB67dS3
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IZ:k?P?UbC]CL:LJG@_0;e3
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+w1779651099
+8apb_bus.sv
+Fapb_bus.sv
+!i122 18
+L0 1 102
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1785238439.000000
+!s107 tb_apb_bus.sv|apb_bus.sv|apb_pwm.sv|apb_serial_multiplier.sv|serial_multiplier.sv|
+Z7 !s90 -reportprogress|300|-sv|serial_multiplier.sv|apb_serial_multiplier.sv|apb_pwm.sv|apb_bus.sv|tb_apb_bus.sv|
+!i113 1
+o-sv
+Z8 tCvgOpt 0
+vAPB_PWM
+R1
+R2
+!i10b 1
+!s100 5izXV:1A=zOh2caI1HNoA1
+R3
+Igd];E^JBggkOmNPInLXJS3
+R4
+S1
+R0
+Z9 w1779634049
+8apb_pwm.sv
+Fapb_pwm.sv
+!i122 18
+L0 2 184
+R5
+r1
+!s85 0
+31
+R6
+Z10 !s107 tb_apb_bus.sv|apb_bus.sv|apb_pwm.sv|apb_serial_multiplier.sv|serial_multiplier.sv|
+R7
+!i113 1
+o-sv
+R8
+n@a@p@b_@p@w@m
+vapb_serial_multiplier
+R1
+R2
+!i10b 1
+!s100 ^DP[BaIKZYME[h;kO]AEH0
+R3
+I=?H6S:9fkZ66QESHnbkDD1
+R4
+S1
+R0
+w1785094820
+8apb_serial_multiplier.sv
+Fapb_serial_multiplier.sv
+!i122 18
+L0 1 152
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+o-sv
+R8
+vserial_multiplier
+R1
+R2
+!i10b 1
+!s100 0<oHYO=KL4n<kC?F7[Uin3
+R3
+IXC_13@;PjOFM`CNW]bWf71
+R4
+S1
+R0
+R9
+8serial_multiplier.sv
+Fserial_multiplier.sv
+!i122 18
+L0 1 123
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+o-sv
+R8
+vtb_apb_bus
+R1
+R2
+!i10b 1
+!s100 fASe@eoLa`1V2U3VYJ<Xc0
+R3
+IVZnnSeC43C042K;1TZ0oE3
+R4
+S1
+R0
+w1785238429
+8tb_apb_bus.sv
+Ftb_apb_bus.sv
+!i122 18
+L0 3 235
+R5
+r1
+!s85 0
+31
+R6
+R10
+R7
+!i113 1
+o-sv
+R8

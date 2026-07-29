@@ -61,7 +61,7 @@ module tb_apb_bus;
    );
       begin
          // APB setup phase
-         @(negedge PCLK);
+         @(posedge PCLK);
          PADDR   = address;
          PWDATA  = data;
          PWRITE  = 1'b1;
@@ -69,10 +69,10 @@ module tb_apb_bus;
          PENABLE = 1'b0;
 
          // APB access phase
-         @(negedge PCLK);
+         @(posedge PCLK);
          PENABLE = 1'b1;
 
-         @(posedge PCLK);
+         @(negedge PCLK);
          #1;
          if (PREADY !== 1'b1)
             $fatal(1, "APB write to 0x%08h did not complete", address);
@@ -81,7 +81,7 @@ module tb_apb_bus;
             $fatal(1, "APB write to 0x%08h returned PSLAVEERR", address);
 
          // Return the bus to its idle state
-         @(negedge PCLK);
+         @(posedge PCLK);
          PADDR   = 32'd0;
          PWDATA  = 32'd0;
          PWRITE  = 1'b0;
@@ -98,7 +98,7 @@ module tb_apb_bus;
    );
       begin
          // APB setup phase
-         @(negedge PCLK);
+         @(posedge PCLK);
          PADDR   = address;
          PWDATA  = 32'd0;
          PWRITE  = 1'b0;
@@ -106,18 +106,18 @@ module tb_apb_bus;
          PENABLE = 1'b0;
 
          // APB access phase
-         @(negedge PCLK);
+         @(posedge PCLK);
          PENABLE   = 1'b1;
          wait_cycles = 0;
 
-         @(posedge PCLK);
+         @(negedge PCLK);
          while (PREADY !== 1'b1) begin
             wait_cycles = wait_cycles + 1;
 
             if (wait_cycles > 100)
                $fatal(1, "APB read from 0x%08h timed out", address);
 
-            @(posedge PCLK);
+            @(negedge PCLK);
          end
 
          #1;
@@ -127,7 +127,7 @@ module tb_apb_bus;
          data = PRDATA;
 
          // Return the bus to its idle state
-         @(negedge PCLK);
+         @(posedge PCLK);
          PADDR   = 32'd0;
          PWRITE  = 1'b0;
          PSEL    = 1'b0;
